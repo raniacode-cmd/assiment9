@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="css/all.min.css">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg  bg-white shadow-sm p-1 >
+        <div class="container ">
+           <div class="d-flex align-items-center justify-content-between mt-1">
+            <div class="icon-circle m-2 shadow-sm"><i class="fa-solid fa-utensils"></i></div>
+           <div class="nav-text mt-3 ">
+            <h1 class="h6 fs-5 fw-bold mb-0">What's For Dinner</h1>
+             <p class="small text-muted ">Your daily meal inspiration</p>
+           </div>
+        </div>
+           <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse  justify-content-end " id="navbarSupportedContent">
+               
+                <div class="d-flex align-items-center gap-2" role="search">
+                   <div class="icons">
+                    <i class="fa-solid fa-bookmark m-2"></i>
+                    <i class="fa-solid fa-clock-rotate-left m-2"></i>
+                    <i class="fa-solid fa-gear m-2"></i>
+                </div>
+                    <div class="img-nav"><img src="img/imgi_1_avatar-4.jpg" alt="صوره شخصيه"></div>
+                </div>
+            </div>
+        </div>
+    </nav>  
+    <section class="section-1  ">
+<div class="container">
+<div class="row bg-white w-75 mx-auto rounded-4  card-big">
+<div class="col-md-4 ">
+<div id="imgSection" class="img-section p-0 ">
+<div class="text-top bg-white rounded-5 m-auto">
+    <i class="fa-solid fa-star stars fs-6" style="color: rgb(255, 212, 59);"></i>
+    <span id="rating" class="number-1"> </span>
+ <span id="reviews" class="number-2"></span>
+</div>
+<div class="text-bottom  d-flex justify-content-center align-items-center ">
+<div class="clock d-flex flex-column align-items-center ">
+    <i class="fa-solid fa-clock fs-5 mb-1 " style="color: rgb(241, 199, 44);"></i>
+<p class="mb-0 prep">Prep Time</p>
+<p id="prepTime" class="mt-0 small fw-bolder"></p>
+
+</div>
+<div class="clock d-flex flex-column align-items-center ">
+    <i class="fa-solid fa-fire-burner fs-5 mb-1" style="color: rgb(229, 25, 7);"></i>
+<p class="mb-0 prep">Cook Time</p>
+<p id="cookTime" class="mt-0 small fw-bolder"></p>
+
+</div>
+<div class="clock d-flex flex-column align-items-center ">
+    <i class="fa-solid fa-users fs-5 mb-1" style="color: rgb(116, 192, 252);"></i>
+    <p class="mb-0 prep">Servings</p>
+    <p id="servings" class="mt-0 small fw-bolder"></p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="titile">
+<div class="mt-4">
+<span id="level" class="green"></span>
+<span id="type" class="blue"></span>
+
+</div>
+<div class="d-flex justify-content-between align-items-center">
+<h3 id="title" class="mt-2 mb-0 fw-bolder"></h3>
+<div class="d-flex align-items-center mt-2 gap-1">
+    <i class="fa-solid fa-bookmark m-2 icon-2 "></i>
+    <i class="fa-solid fa-share-nodes icon-3"></i>
+</div>
+</div>
+<p id="description" class="mt-0 basil"></p>
+<div class="d-flex align-items-center  mt-1 color-1">
+    <div class="icon-4 m-2"><i id="iconBox"  style="color: rgb(246, 55, 30);"></i></div>
+   <div class="text-1 mt-3 ">
+    <p id="warning" class="mb-0 color-2"></p>
+     <p id="warningText" class="color-3"> </p>
+   </div>
+</div>
+</div>
+<div class="container ">
+    <ul class="nav nav-tabs mt-4 " id="myTab" role="tablist ">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home-tab-pane" type="button" role="tab" aria-controls="home-tab-pane" aria-selected="true"><i class="fa-solid fa-list-check"></i>Ingredients</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile-tab-pane" type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="false"><i class="fa-solid fa-book-open"></i>Instructions</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="Nutrition-tab" data-bs-toggle="tab" data-bs-target="#Nutrition-tab-pane" type="button" role="tab" aria-controls="Nutrition-tab-pane" aria-selected="false"><i class="fa-solid fa-chart-pie"></i>Nutrition</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="-tab" data-bs-toggle="tab" data-bs-target="#contact-tab-pane" type="button" role="tab" aria-controls="contact-tab-pane" aria-selected="false"><i class="fa-solid fa-lightbulb"></i>Chef's Tips</button>
+          </li>
+      </ul>
+      <div class="tab-content" id="myTabContent">
+        <div class="tab-pane fade show active" id="home-tab-pane" role="tabpanel" aria-labelledby="home-tab" tabindex="0"><div class="recipe-card  d-flex  align-items-center mt-3 p-4">
+            <ul class="list-unstyled">
+            <li class="recipe-item">
+            <span class="one">1</span>
+            <span id="ingridents"></span>
+            </li>
+            
+            <li class="recipe-item">
+                <span class="one">2</span>
+                <span id="crushed"></span>
+                </li>
+            
+            
+                <li class="recipe-item" >
+                    <span class="one">3</span>
+                    <span id="fresh"></span>
+                    </li>
+            
+                    <li class="recipe-item" >
+                        <span class="one">4</span>
+                        <span id="basil"></span>
+                        </li>
+                        <li class="recipe-item">
+                            <span class="one">5</span>
+                            <span id="olive"></span>
+                            </li>
+            
+                            <li class="recipe-item">
+                                <span class="one">6</span>
+                                <span id="cloves" ></span>
+                                </li>
+            
+                                <li class="recipe-item" >
+                                    <span class="one">7</span>
+                                    <span id="Salt"></span>
+                                    </li>
+                                    <li class="recipe-item" >
+                                        <span class="one">8</span>
+                                        <span id="cheese"></span>
+                                        </li>
+            
+            </ul>
+            </div></div>
+        <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel" aria-labelledby="profile-tab" tabindex="0"><div class="recipe-card-1 d-flex  align-items-center mt-3 p-2">
+            <ul class="list-unstyled">
+            <li class="recipe-item-1">
+            <span class="two fs-5 ">1</span>
+            <span id="dough"></span>
+            </li>
+            
+            <li class="recipe-item-1">
+                <span class="two fs-5">2</span>
+                <span id="Preheat"></span>
+                </li>
+            
+            
+                <li class="recipe-item-1" >
+                    <span class="two fs-5 ">3</span>
+                    <span id="mix"></span>
+                    </li>
+            
+                    <li class="recipe-item-1" >
+                        <span class="two fs-5 ">4</span>
+                        <span id="roll"></span>
+                        </li>
+                        <li class="recipe-item-1">
+                            <span class="two fs-5 ">5</span>
+                            <span id="spread" ></span>
+                            </li>
+            
+                         
+            
+            </ul>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            </div></div>
+        <div class="tab-pane fade" id="Nutrition-tab-pane" role="tabpanel" aria-labelledby="Nutrition-tab" tabindex="0"><div class="container row mt-3">
+            <div class="col-6">
+                <div class="d-flex justify-content-between align-items-center box mb-3">
+                    <div class="d-flex align-items-center ">
+                        <div class="box-1 me-2 "><i class="fa-solid fa-fire" style="color: rgb(219, 46, 22);"></i></div>
+                        <span class="gray">Calories</span>
+                    </div>
+                    <div id="calories" class="fw-bold"></div>
+                </div>
+                <div class="d-flex justify-content-between align-content-center box mb-3">
+                    <div class="d-flex align-items-center">
+                        <div class="box-2 me-2 "><i class="fa-brands fa-pagelines"></i></div>
+                        <span class="gray">Carbohydrates</span>
+                    </div>
+                    <div id="carbohyDrates" class="fw-bold"></div>
+                </div>
+                <div class="d-flex justify-content-between align-items-center box mb-3">
+                    <div class="d-flex align-items-center">
+                        <div class="box-3 me-2 "><i class="fa-solid fa-seedling"></i></div>
+                        <span class="gray">Fiber</span>
+                    </div>
+                    <div id="fiber" class="fw-bold"></div>
+                </div>
+            </div>
+            <div class="col-6">
+                 <div class="d-flex justify-content-between align-content-center box mb-3">
+                    <div class="d-flex align-items-center">
+                        <div class="box-4 me-2 "><i class="fa-solid fa-dumbbell"></i></div>
+                        <span class="gray">Protein</span>
+                    </div>
+                    <div id="protein" class="fw-bold"></div>
+                </div>
+                <div class="d-flex justify-content-between lign-content-center box mb-3">
+                    <div class="d-flex align-items-center">
+                        <div class="box-5 me-2"><i class="fa-solid fa-droplet"></i></div>
+                        <span class="gray">Fat</span>
+                    </div>
+                    <div id="fat" class="fw-bold"></div>
+                </div>
+                <div class="d-flex justify-content-between lign-content-center box mb-3">
+                    <div class="d-flex align-items-center">
+                        <div class="box-6 me-2"><i class="fa-solid fa-cube"></i></div>
+                        <span class="gray">Sodium</span>
+                    </div>
+                    <div id="sodium" class="fw-bold">920mg</div>
+                </div>
+            </div>
+        </div></div>
+        <div class="tab-pane fade" id="contact-tab-pane" role="tabpanel" aria-labelledby="contact-tab" tabindex="0"><div class="recipe-card-2 d-flex  align-items-center mt-3 p-4">
+            <ul class="list-unstyled">
+            <li class="recipe-item-2 mb-3">
+            <span class="three fs-5 "><i class="fa-solid fa-check"></i></span>
+            <span id="stone"></span>
+            </li>
+            
+            <li class="recipe-item-2 mb-3">
+                <span class="three fs-5"><i class="fa-solid fa-check"></i></span>
+                <span id="more"></span>
+                </li>
+            
+            
+                <li class="recipe-item-2 mb-3" >
+                    <span class="three fs-5 "><i class="fa-solid fa-check"></i></span>
+                    <span id="item"></span>
+                    </li>
+            
+                    <li class="recipe-item-2 " >
+                        <span class="three fs-5 "><i class="fa-solid fa-check"></i></span>
+                        <span id="name"></span>
+                        </li>
+                        
+            
+                         
+            
+            </ul>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            </div></div>
+      
+      </div>
+
+</div>
+<hr class="mt-5">
+<button onclick="changeRecipe()" class="btn mt-3 mb-3 p-2"><i class="fa-solid fa-arrows-rotate"></i>  Try Another recipe</button>
+</div>
+</div>
+</div> 
+</section>
+
+
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>    
+<script src="js/index.js"></script>
+</body>
+</html>
